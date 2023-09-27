@@ -1,4 +1,3 @@
-Welcome to the barbearia-do-otavio wiki!
 <!DOCTYPE html>
 <html>
     <head>
